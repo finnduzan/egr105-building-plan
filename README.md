@@ -1,4 +1,29 @@
-# Building Plan
+# Building Plan: Site & Structural Design Tool
+
+**Python program and Streamlit web app that grades a building site and sizes the columns, footings and wind system for a multistory building in Durham, NC.**
+Duke University · EGR 105 team project · Fall 2026
+
+📄 **Project write-up:** [finnduzan.github.io/building-plan](https://finnduzan.github.io/building-plan/)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
+
+### Result for the default building (10,000 ft², 5 stories, 13 ft per story)
+
+| | Result |
+|---|---|
+| Lowest-cost site grading | **$9,214.81** (892.84 yd³ cut, 864.20 yd³ fill) |
+| Column spacing | **16.67 ft** (6 bays), 14 in square columns |
+| Footing | **99 in × 22 in**, 7 bars each way |
+| Soil pressure under wind | **4,367 psf** (limit 4,500) |
+| Checks | ✅ Axial capacity, one- and two-way shear, bending, uplift, soil bearing |
+
+### My role
+**Finn Duzan:** cut-and-fill earthwork module ([`cut_fill.py`](cut_fill.py)) and the Streamlit web app ([`app.py`](app.py)).
+Teammates: Advaith Sunkari (column design), Marvin Hernandez (footing design), Leo Brown (wind resistance and integration).
+
+> Originally developed on Duke's GitLab; copied here as a portfolio snapshot without the original commit history.
+
+---
 
 ## Description
 
